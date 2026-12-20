@@ -1,1 +1,1 @@
-# aqeelnqbportfolio.github.io
+# aqeelnqb.github.io/portfolio
